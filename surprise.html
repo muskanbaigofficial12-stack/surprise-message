@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Special Message 💌</title>
+  <style>
+    body {
+      background-color: #ffebee;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      color: #b71c1c;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 50px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(255, 0, 0, 0.3);
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-top: 10px;
+      display: none;
+    }
+
+    .love {
+      color: red;
+      font-weight: bold;
+      font-size: 20px;
+      margin-top: 15px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="card" onclick="showMessage()">
+    <h1>💌 A Special Reminder from Muskan 💌</h1>
+    <p>You’re special, no matter who you are or where you are 💖</p>
+    <div class="love">I love you ❤</div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.querySelector("p").style.display = "block";
+      document.querySelector(".love").style.display = "block";
+    }
+  </script>
+</body>
+</html>
